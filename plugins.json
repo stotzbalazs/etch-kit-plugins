@@ -1,0 +1,20 @@
+{
+  "etch-wpml-guard": {
+    "name": "Etch WPML Translation Guard",
+    "version": "1.0.1",
+    "package": "https://raw.githubusercontent.com/stotzbalazs/etch-kit-plugins/main/zips/etch-wpml-guard-1.0.1.zip",
+    "requires": "6.2",
+    "requires_php": "7.4",
+    "author": "Swiss Tomato",
+    "updated": "2026-12-04"
+  },
+  "st-agent-bridge": {
+    "name": "ST Agent Bridge",
+    "version": "0.5.1",
+    "package": "https://raw.githubusercontent.com/stotzbalazs/etch-kit-plugins/main/zips/st-agent-bridge-0.5.1.zip",
+    "requires": "6.2",
+    "requires_php": "7.4",
+    "author": "Swiss Tomato",
+    "updated": "2026-12-04"
+  }
+}
