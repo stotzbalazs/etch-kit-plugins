@@ -6,15 +6,15 @@
     "requires": "6.2",
     "requires_php": "7.4",
     "author": "Swiss Tomato",
-    "updated": "2026-12-09"
+    "updated": "2026-12-11"
   },
   "st-agent-bridge": {
     "name": "ST Agent Bridge",
-    "version": "0.5.2",
-    "package": "https://raw.githubusercontent.com/stotzbalazs/etch-kit-plugins/main/zips/st-agent-bridge-0.5.2.zip",
+    "version": "0.5.3",
+    "package": "https://raw.githubusercontent.com/stotzbalazs/etch-kit-plugins/main/zips/st-agent-bridge-0.5.3.zip",
     "requires": "6.2",
     "requires_php": "7.4",
     "author": "Swiss Tomato",
-    "updated": "2026-12-09"
+    "updated": "2026-12-11"
   }
 }
